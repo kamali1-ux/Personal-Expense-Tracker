@@ -4,6 +4,12 @@
 ## Project Description
 A simple Python-based Personal Expense Tracker that helps users manage their daily expenses using CSV file storage.
 
+## 🚀 Live Demo
+
+Try the application here:
+
+[Personal Expense Tracker – Live Demo](https://personal-expense-tracker-tapp3xu57zcxylj3lytodku.streamlit.app/)
+
 ## Features
 - Add new expenses
 - View all expenses
